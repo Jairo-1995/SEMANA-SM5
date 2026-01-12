@@ -3,6 +3,6 @@ class ServicioViaje:
         if viaje.conductor.disponible:
             viaje.conductor.disponible = False
             total = viaje.calcular_tarifa()
-            return f"🚗 Viaje iniciado | Total a pagar: ${total:.2f}"
+            return f"Viaje iniciado | Total a pagar: ${total:.2f}"
         else:
-            return "❌ No hay conductores disponibles"
+            return "No hay conductores disponibles"

@@ -5,10 +5,10 @@ from servicios.servicioViaje import ServicioViaje
 
 def main():
     # Crear usuario
-    usuario1 = Usuario("Carlos Pérez", "0991234567")
+    usuario1 = Usuario("Maria Lopez", "0991234567")
 
     # Crear conductor
-    conductor1 = Conductor("Juan Gómez", "Toyota Corolla")
+    conductor1 = Conductor("Juan Gómez", "mazda cx-5")
 
     # Crear viaje
     viaje1 = Viaje(
@@ -27,5 +27,5 @@ def main():
     print(conductor1)
     print(servicio.iniciar_viaje(viaje1))
 
-    if __name__ == "__main__":
+if __name__ == "__main__":
       main()
